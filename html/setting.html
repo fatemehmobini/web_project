@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تنظیمات</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script defer src="../javascript/script.js"></script>
+<style>
+
+   body {
+    box-sizing: border-box;
+    background-color:  rgb(241, 241, 241); 
+    justify-content: center;
+    align-items: center;
+    display: flex; 
+    height: 100vh;
+    margin: 0;
+    overflow: hidden;
+}
+.header {
+    position: fixed; /* ثابت کردن در بالای صفحه */
+    top: 0;
+    right: 0px;
+    width:100%; /* گرفتن کل عرض صفحه */
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between; /* تنظیم محتوا */
+    padding: 10px;
+    background-color: rgb(109, 0, 0);
+    z-index: 1000; /* نمایش در اولویت بالاتر */
+}
+
+a {
+    
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    position: relative;
+    top: 20px;
+    margin-top: auto;
+    margin-bottom: auto;
+    text-decoration: none;
+    color: black;
+}
+
+.button-container {
+    background-color: rgba(188, 188, 188, 0.67); 
+    border-radius: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    width: 80%;
+    height: 40%;
+}
+
+button {
+    width: 280px;
+    height: 80px;
+    text-align: center;
+    border-radius: 8px;
+    font-size: 18px;
+    font-weight: bold;
+    font-family: Arial, Helvetica, sans-serif;
+    color: white;
+    background-color: rgb(110, 110, 110);
+    cursor: pointer;
+
+}
+button:hover {
+    background-color: rgba(28, 28, 28, 0.848);
+    color: white;
+    transform: scale(1.1);
+}
+@media screen and (max-width: 576px) {
+    .button-container {
+        flex-direction: column;
+    }
+    
+    button {
+        width: 80%;
+        height: 60px;
+        font-size: 16px;
+    }
+}
+</style>
+</head>
+<body dir="rtl">
+    <div class="header">
+        <a href="../html/header.html">بازگشت  </a>
+        <img class="img2" src="../images/image--rasanika.png" >
+        <img class="img3" src="../images/logo (2).png" >
+        <img class="img4" src="../images/Bell-youtubepng.parspng.com_.png" alt="">
+    </div>  
+    <div class="button-container">
+        
+        <button onclick="location.href='../html/admin.html'">ادمین و مسئول واحد</button>
+        <button onclick="location.href='../html/super-admin.html'">ادمین</button>
+        <button onclick="location.href='../html/super-admin2.html'">مسئول انتقال داده، ادمین و مسئول واحد</button>
+    </div>
+    
+</body>
+</html>

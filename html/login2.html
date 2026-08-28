@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم کاربر جدید و ویرایش</title>
+    <style>
+        body{
+            background-color: rgb(230, 230, 230);
+        }
+        .box5 {
+            width: 600px;
+            height: 590px;
+            margin: 0 auto;
+            padding: 20px;
+            border:2px solid brown;
+            box-shadow: 3px 3px 13px black;
+            border-radius: 5px;
+            background-color: #d0d0d0;
+        }
+       #img5{
+           width: 150px;
+            height:150px;
+            margin-left: auto;
+         margin-right:200px;
+        }
+        .fieldset {
+            height: 540px;
+            overflow: auto;
+            background-color: white;
+            box-shadow: 2px 2px 5px black;
+            padding: 20px;
+        }
+
+        hr {
+            color: brown;
+            margin: 20px 0;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        input[type="submit"]{
+            width: 90px;
+            height: 35px;
+            background-color: brown;
+            color: white;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="file"],
+        input[type="date"] {
+            width: 200px;
+            height: 20px;
+            padding: 5px;
+            border: 1px solid brown;
+            border-radius: 3px;
+            margin-bottom: 15px;
+        }
+
+        .radio-group {
+            margin-bottom: 15px;
+        }
+
+        .radio-group input {
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body dir="rtl">
+    <div class="header">
+        <a href="../html/login.html" dir="rtl";">بازگشت</a>
+    </div> 
+    <br>
+    <br>
+<div class="box5">
+    <fieldset class="fieldset">
+
+        <br> 
+        <img src="../images/large_2995a95f-3081-4487-a314-b8ca04c6f2d8.webp" id="img5" >
+
+        <div>
+        <p>انتخاب تصویر نمایه:</p>
+        <input type="file" dir="ltr" style="position: relative; right: 150px;">
+        <hr>     
+        <p>انتخاب سطح دسترسی:</p>   
+        <select style="width: 400px; height: 26px;position: relative; right: 60px;" >
+            <option >     </option>
+            <option >ادمین</option>
+            <option >مسئول واحد</option>
+            <option >مسئول انتقال دیتا</option>
+
+        </select>
+        <hr>     
+        <p>انتخاب محل دسترسی:</p>   
+        <select style="width: 400px; height: 26px;position: relative; right: 60px;" >
+            <option >     </option>
+            <option >دفتر مرکزی</option>
+            <option > واحد مربوطه</option>
+            <option > دسترسی از راه دور </option>
+        </select>
+        <br><br>
+        <input type="submit" value="ثبت" style="width: 70px; height: 30px; background-color: brown; position: relative; right: 230px;
+             color: white;" onclick="newpage2();">
+        </div>
+    </fieldset>
+</div>
+</body>
+<script>
+    function newpage2(){
+        window.open('login3.html');
+    }
+</script>
+</html>
+  

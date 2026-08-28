@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>اپلیکیشن احراز هویت</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script defer src="../javascript/script.js"></script>
+
+</head>
+<body dir="rtl">
+ <div class="header">
+        <img class="img1" src="../images/menuu.png" alt="منو" id="menuToggle">
+        <img class="img1-mobile" src="../images/menu-icon-24.png" alt="منو موبایل" id="menuToggleMobile">
+        <img class="img2" src="../images/image--rasanika.png" >
+        <img class="img3" src="../images/logo (2).png" >
+        <img class="img4" src="../images/Bell-youtubepng.parspng.com_.png" alt="">
+ </div>
+     <div class="wrap">
+        <div class="sidebar" id="sidebar">
+            <ul >
+             
+              <li class="a1">
+                  <img class="img11" src="../images/home.jpg" > 
+                  
+                  <a href="../html/header.html">
+                      صفحه اصلی</a>
+              </li>
+              <li class="a1">
+                  <img class="img11" src="../images/Icn1001521www.tiktarh.com_.jpg" > 
+                  
+                  <a href="../html/login.html">
+                      عضویت </a>
+              </li>
+              <li class="a1">
+                  <img class="img11" src="../images/4photoshop-icon-man-user-آیکون-کاربر.jpg" > 
+                  
+                  <a href="../html/profile2.html">
+                      پروفایل</a>
+              </li>
+                   <li class="a1">
+                      <img class="img11" src="../images/photo19014802352.jpg" > 
+                      <a href="../html/face1.html">
+                          تشخیص چهره
+                      </a>
+                  </li>
+                  <li class="a1">
+                      <img class="img11" src="../images/photo19014802341.jpg" > 
+                      
+                      <a href="../html/setting.html">
+                          تنظیمات</a>
+                     
+                  </li>
+                  <li class="a1">
+                      <img class="img11" src="../images/Icn1001398www.tiktarh.com_.jpg" > 
+                      
+                      <a href="">
+                          گزارشات</a>
+                     
+                  </li>
+                
+                  <li class="a1">
+                      <img class="img11" src="../images/exit.png" > 
+                      
+                      <a href="../html/header.html">
+                      خروج
+                      </a>
+                     
+                  </li>
+  
+              </ul>
+          </div>
+    <div class="box4" dir="rtl">
+       <fieldset>
+        <legend style="color: brown; font-weight: bolders; font-size: larger;">عضویت</legend>
+        <form onsubmit="return validateForm()">
+            <p>نام:</p>
+            <input type="text" id="name" style="width: 350px; height: 25px;" required>
+        
+            <p>نام خانوادگی:</p>
+            <input type="text" id="lastname" style="width: 350px; height: 25px;" required>
+        
+            <p>کد شناسه کاربر:</p>
+            <input type="text" id="userid" style="width: 350px; height: 25px;" required>
+
+        
+            <p>کد ملی:</p>
+            <input type="text" id="melicode" style="width: 350px; height: 25px;" required>
+        
+            <br><br>
+            <input type="submit" value="ثبت" style="width: 70px; height: 30px; background-color: brown; position: relative; right: 170px;
+             color: white;" onclick="newpage()";>
+        </form>
+       
+        
+       </fieldset>
+    </div>
+    </div>
+    
+</body>
+       <script>
+               function newpage(){
+        var userid=document.getElementById('userid').value;
+    var melicode=document.getElementById('melicode').value;
+        
+        if(userid===melicode){
+        alert("کد شناسه و کدملی نمیتواند برابر باشد ");
+    }
+    else{
+        window.open('login2.html');
+    }
+}
+      </script>
+</html>

@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم کاربر جدید و ویرایش</title>
+    <style>
+        body{
+            background-color: rgb(230, 230, 230);
+        }
+        .form-container {
+            width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border:2px solid brown;
+            box-shadow: 3px 3px 13px black;
+            border-radius: 5px;
+            background-color: #d0d0d0;
+            margin-top: 80px;
+        }
+
+        .fieldset {
+            overflow: auto;
+            background-color: white;
+            box-shadow: 2px 2px 5px black;
+            padding: 20px;
+    
+        }
+
+        hr {
+            color: brown;
+            margin: 20px 0;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        input[type="submit"]{
+            width: 90px;
+            height: 35px;
+            background-color: brown;
+            color: white;
+        }
+        input[type="password"],
+        input[type="file"]{
+            width: 200px;
+            height: 20px;
+            padding: 5px;
+            border: 1px solid brown;
+            border-radius: 3px;
+            margin-bottom: 15px;
+            margin-left: 90px;
+            margin-right: 170px;
+        }
+    </style>
+</head>
+<body dir="rtl">
+    <div class="header">
+        <a href="../html/setting.html" dir="rtl";">بازگشت</a>
+        <label for="" style="color: rgb(40, 40, 41); font-weight: bolder; font-size: xx-large; position: relative;top: 20px; right: 600px;">تنظیمات</label>
+    </div> 
+    <br>
+    <br>
+<div class="form-container">
+    <fieldset class="fieldset">
+        
+     <p>تغییر رمز عبور:</p>
+     <input type="password" name="" id="">
+     <hr>
+     <p>ایمپورت فرد جدید:</p>
+     <input type="file" dir="ltr">
+     <br><br>
+          <input type="submit" style=" margin-right: 250px;" onclick="alert();" value="ثبت">
+    </fieldset>
+</div>
+</body>
+</html>

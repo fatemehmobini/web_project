@@ -1,0 +1,144 @@
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم کاربر جدید و ویرایش</title>
+    <style>
+        body{
+            background-color: rgb(230, 230, 230);
+        }
+        .form-container {
+            width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border:2px solid brown;
+            box-shadow: 3px 3px 13px black;
+            border-radius: 5px;
+            background-color: #d0d0d0;
+        }
+
+        .fieldset {
+            overflow: auto;
+            background-color: white;
+            box-shadow: 2px 2px 5px black;
+            padding: 20px;
+        }
+
+        hr {
+            color: brown;
+            margin: 20px 0;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        input[type="submit"]{
+            width: 90px;
+            height: 35px;
+            background-color: brown;
+            color: white;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="file"],
+        input[type="date"] {
+            width: 200px;
+            height: 20px;
+            padding: 5px;
+            border: 1px solid brown;
+            border-radius: 3px;
+            margin-bottom: 15px;
+        }
+
+        .radio-group {
+            margin-bottom: 15px;
+        }
+
+        .radio-group input {
+            margin-right: 5px;
+        }
+    </style>
+</head>
+<body dir="rtl">
+    <div class="header">
+        <a href="../html/setting.html" dir="rtl";">بازگشت</a>
+        <label for="" style="color: rgb(40, 40, 41); font-weight: bolder; font-size: xx-large; position: relative;top: 20px; right: 600px;">تنظیمات</label>
+    </div> 
+    <br>
+    <br>
+<div class="form-container">
+    <fieldset class="fieldset">
+    
+        <div class="radio-group">
+            <br>
+            <span>دسترسی:</span>
+            <input type="radio" name="access" id="active">
+            <label for="active">فعال</label>
+            <input type="radio" name="access" id="inactive">
+            <label for="inactive">غیر فعال</label>
+        </div>
+
+        <hr>
+        <label>ویرایش تصویر:</label>
+        <input type="file" dir="ltr" style="position: relative; right: 150px;">
+        <hr>
+
+        <p>ویرایش اطلاعات فردی:</p>
+        <label for="first-name">نام:</label>
+        <label for="last-name" style="position: relative; right: 230px;">نام خانوادگی:</label>
+        <br>
+        <input type="text" id="first-name" >
+        <input type="text" id="last-name"style="position: relative; right: 50px;">
+        <br>
+        <label for="national-code">کد ملی:</label>
+        <label for="email" style="position: relative; right:195px;">ایمیل:</label>
+        <br>
+        <input type="text" id="national-code">
+        <input type="email" id="email" style="position: relative; right: 50px;">
+        <hr>
+
+        <p>ویرایش شیفت:</p>
+        <label for="">ویرایش ساعت شیفت</label>
+        <input type="time">
+        <br>
+        <label for="">ویرایش تاریخ شیفت</label>
+         <input type="date">
+        <hr>
+        <p>تغییر رمز عبور:</p>
+        <label for="">رمز عبور قبلی:</label>
+         <input type="text">
+         <br>
+        <label for="">رمز عبور جدید:</label>
+        <input type="text">
+        <br>
+        <hr>
+        <p>نقش مسئول:</p>   
+        <select style="width: 400px; height: 26px;position: relative; right: 60px;" >
+            <option >     </option>
+            <option >ادمین</option>
+            <option >مسئول واحد</option>
+            <option >مسئول انتقال دیتا</option>
+
+        </select>
+
+        <hr style="padding: 1px;">
+
+        <p>ویرایش ساعت تردد:</p>
+        <label for=""> ساعت ورود</label>
+        <input type="time">
+        <br>
+        <label for=""> ساعت خروج</label>
+         <input type="time">
+
+         <br>
+         <input type="submit" name="" id="" value="ثبت ">
+ 
+    </fieldset>
+</div>
+
+</body>
+</html>

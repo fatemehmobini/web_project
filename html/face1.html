@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script defer src="../javascript/script.js"></script>
+
+    <style>
+        body{
+            background-color:  rgb(241, 241, 241);
+            margin: 0;
+            box-sizing: border-box; 
+        }
+        a {
+    
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+    position: relative;
+    top: 20px;
+    margin-top: auto;
+    margin-bottom: auto;
+    text-decoration: none;
+    color: black;
+}
+        video {
+            margin-top: auto;
+            margin-right: auto;
+            background-color:  rgb(210, 210, 210);
+            border: 2px solid rgb(108, 108, 108);
+            box-shadow: 5px 5px 20px rgb(60, 60, 60);
+            width: 500px;
+            height: 400px;
+            
+        }
+        ul{
+        list-style: none;
+            width: 800px;
+            height:200px ;
+            line-height: 1.3;
+            color:brown
+         
+        }
+        .time-box {
+            display: inline;
+           margin-right: auto ;
+           margin-left: auto;
+            bottom: 10px;
+            color: rgb(63, 0, 0);
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 18px;
+        }
+        @media (max-width: 768px) {
+            body {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+                text-align: center;
+            }
+        
+            video {
+                width: 100%;
+                height: auto;
+                max-width: 400px; /* تنظیم حداکثر اندازه برای موبایل */
+            }
+        
+            ul {
+                width: 90%; /* تنظیم عرض لیست برای موبایل */
+                height: auto;
+                padding: 10px;
+                font-size: 14px;
+            }
+        
+            .time-box {
+                font-size: 16px;
+                padding: 5px;
+                display: inline;
+            }
+        }
+        .h2:hover{
+            font-weight: bold;
+            color: brown;
+        }
+        
+            </style>
+</head>
+<body dir="rtl">
+    <div class="header">
+        <a href="../html/header.html">بازگشت</a>
+        <img class="img2" src="../images/image--rasanika.png" >
+        <img class="img3" src="../images/logo (2).png" >
+        <img class="img4" src="../images/Bell-youtubepng.parspng.com_.png" alt="">
+    </div> 
+ <h2 class="hhh">*تشخیص چهره*</h2>
+    <div class="box2">
+        
+        <div class="hh">
+        <ul dir="rtl">
+            <h4>به نکات زیر توجه فرمایید:</h4>
+            <br>
+            <li>لطفا به صورت کامل در مرکز دوربین قرار بگیرید✅</li>
+            <br>
+            <li> چهره شما به صورت کامل داخل کادر قرار گیرد  ✅<br></li>
+            <br>
+            <li>حدالامکان در مکانی خلوت و پرنور قرار بگیرید✅ <br></li>
+            <br>
+           </ul>
+         </div>
+        <br><br>
+        <video id="video" autoplay></video>
+        <div class="time-box">
+         <span id="datetime"></span>
+         </div>
+         <h3>تشخیص چهره با موفقیت انجام شد</h3>
+        
+    </div>
+</div>
+    </div>
+</body>
+<script>
+const video = document.getElementById("video");
+const captureButton = document.getElementById("capture");
+
+// درخواست دسترسی به دوربین
+navigator.mediaDevices.getUserMedia({ video: true })
+    .then(stream => {
+        video.srcObject = stream;
+    })
+    .catch(error => {
+        console.error("خطا در دسترسی به دوربین:", error);
+    });
+//تابع نمایش زمان
+function updateDateTime() {
+const now = new Date();
+document.getElementById("datetime").innerText = now.toLocaleString("fa-IR");
+}
+setInterval(updateDateTime, 1000);
+//بعد دسترسی به دوربین تگ اچ 3 نشون داده میشه 
+video.addEventListener("loadeddata", () => {
+    document.querySelector("h3").style.display = "block";
+});
+//بعد دسترسی به ذوربین ساعت نشون داده میشه
+video.addEventListener("loadeddata", () => {
+    document.querySelector(".time-box").style.display = "block";
+});
+//بعد 5 ثانیه دوربین خاموش میشه
+video.addEventListener("loadeddata", () => {
+    setTimeout(() => {
+        video.srcObject.getTracks().forEach(track => track.stop());
+    }, 5000);
+});
+
+</script>
+
+
+</html>

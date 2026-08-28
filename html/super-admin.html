@@ -1,0 +1,150 @@
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم کاربر جدید و ویرایش</title>
+    <style>
+        body{
+            background-color: rgb(230, 230, 230);
+        }
+        .form-container {
+            width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border:2px solid brown;
+            box-shadow: 3px 3px 13px black;
+            border-radius: 5px;
+            background-color: #d0d0d0;
+        }
+
+        .fieldset {
+            overflow: auto;
+            background-color: white;
+            box-shadow: 2px 2px 5px black;
+            padding: 20px;
+        }
+
+        hr {
+            color: brown;
+            margin: 20px 0;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        input[type="submit"]{
+            width: 90px;
+            height: 35px;
+            background-color: brown;
+            color: white;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="file"],
+        input[type="date"] {
+            width: 200px;
+            height: 20px;
+            padding: 5px;
+            border: 1px solid brown;
+            border-radius: 3px;
+            margin-bottom: 15px;
+        }
+
+        .radio-group {
+            margin-bottom: 15px;
+        }
+
+        .radio-group input {
+            margin-right: 5px;
+        }
+        @media screen and (max-width: 576px) {
+    .form-container {
+        width: 90%; /* تنظیم عرض کمتر برای نمایش در موبایل */
+        padding: 15px;
+    }
+
+    label {
+        font-size: 14px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="file"],
+    input[type="date"],
+    select {
+        width: 100%; /* فیلدهای ورودی به اندازه صفحه تنظیم شوند */
+        height: 30px;
+    }
+    }
+    </style>
+</head>
+<body dir="rtl">
+    <div class="header">
+        <a href="../html/setting.html" dir="rtl";">بازگشت</a>
+        <label for="" style="color: rgb(40, 40, 41); font-weight: bolder; font-size: xx-large; position: relative;top: 20px; right: 600px;">تنظیمات</label>
+    </div> 
+    <br>
+    <br>
+<div class="form-container">
+    <fieldset class="fieldset">
+        
+        <br>
+        <label for="">تنظیم ساعت </label>
+        <input type="time">
+        <br>
+        <label for="">تنظیم تاریخ </label>
+         <input type="date">
+        
+
+        <hr>
+        <label>حذف تصاویر افراد ناشناس:</label>
+        <input type="file" dir="ltr" style="position: relative; right: 150px;">
+        <hr>
+        <p>تنظیم ساعات شیفت کاری:</p>
+        <label>تنظیم ساعت شروع شیفت:</label>
+        <input type="time" >
+        <br>
+        <label>تنظیم ساعت پایان شیفت:</label>
+        <input type="time" >
+        
+        <hr>
+        
+        <p>انتخاب روز تعطیل:</p>
+        <input type="date" >
+        <br>
+        <label>تعداد مجاز اصلاح ساعت کاری:</label>
+        <input type="number"  min="1" max="10" value="1">
+        
+        <hr>
+        
+        <p>تنظیمات شبکه:</p>
+        <p>اتصال به:</p>
+        <select style="width: 350px; height:28px; margin-left: 50px; margin-right: 90px;">
+            <option>   </option>
+            <option > WiFi</option>
+            <option > شبکه محلی</option>
+        </select>
+        <br>
+
+        <p for="ipAddress">تعیین آدرس IP:</p>
+        <input type="text" id="ipAddress" name="ipAddress" placeholder="مثال: 192.168.1.1"
+            style="width: 200px; height: 25px;" 
+            pattern="\b(?:\d{1,3}\.){3}\d{1,3}\b" 
+          >
+        <hr>
+        <p>نوع ثبت داده افراد:</p>
+        <input type="radio" name="acces" id="active">
+        <label for="active">عکس کامل</label>
+        <input type="radio" name="acces" id="inactive">
+        <label for="inactive">عکس کد شده </label>
+        <br><br>
+          <input type="submit" name="" id="" value="ثبت " style="margin-left:70px; margin-right: 240px;">
+    </fieldset>
+</div>
+
+</body>
+</html>

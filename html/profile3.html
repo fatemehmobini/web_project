@@ -1,0 +1,145 @@
+
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فرم کاربر جدید و ویرایش</title>
+    <style>
+        body{
+            background-color: rgb(230, 230, 230);
+        }
+        .form-container {
+            width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border:2px solid brown;
+            box-shadow: 3px 3px 13px black;
+            border-radius: 5px;
+            background-color: #d0d0d0;
+        }
+
+        .fieldset {
+            overflow: auto;
+            background-color: white;
+            box-shadow: 2px 2px 5px black;
+            padding: 20px;
+        }
+
+        hr {
+            color: brown;
+            margin: 20px 0;
+        }
+
+        label {
+            display: inline-block;
+            margin-bottom: 10px;
+        }
+
+        input[type="submit"]{
+            width: 110px;
+            height: 35px;
+            background-color: brown;
+            color: white;
+            position: relative;
+            right: 170px;
+        }
+        input[type="text"],
+        input[type="email"],
+        input[type="file"],
+        input[type="date"] {
+            width: 200px;
+            height: 20px;
+            padding: 5px;
+            border: 1px solid brown;
+            border-radius: 3px;
+            margin-bottom: 15px;
+        }
+
+        .radio-group {
+            margin-bottom: 15px;
+        }
+
+        .radio-group input {
+            margin-right: 5px;
+        }
+        #img5{
+           width: 150px;
+            height:150px;
+            margin-left: auto;
+         margin-right:200px;
+        }
+    </style>
+</head>
+<body dir="rtl">
+    <div class="header">
+        <a href="../html/profile2.html" dir="rtl";">بازگشت</a>
+    </div> 
+    <br>
+    <br>
+<div class="form-container">
+    <fieldset class="fieldset">
+        <br>
+        <legend>جزییات حساب کاربری</legend>
+        <br>
+        <img src="../images/large_2995a95f-3081-4487-a314-b8ca04c6f2d8.webp" id="img5" >
+        <br><br><br>
+        <label>ویرایش تصویر:</label>
+        <input type="file" dir="ltr" style="position: relative; right: 150px;">
+        <hr>
+        
+        <p>    </p>
+        <label for="first-name">نام:</label>
+        <label for="last-name" style="position: relative; right: 230px;">نام خانوادگی:</label>
+        <br>
+        <input type="text" id="first-name" value="علی">
+        <input type="text" id="last-name"style="position: relative; right: 50px;" value="احمدی">
+        <br>
+        <label for="first-name">نام کاربری:</label>
+        <label for="password" style="position: relative; right: 175px;"> رمز عبور:</label>
+        <br>
+        <input type="text" id="first-name" value="A-Ahmadi2021" >
+        <input type="text" id="last-name"style="position: relative; right: 50px;" value="A4357711">
+        <br>
+        <label for="national-code">کد ملی:</label>
+        <label for="email" style="position: relative; right:195px;">ایمیل:</label>
+        <br>
+        <input type="text" id="national-code" value="0024851625">
+        <input type="email" id="email" style="position: relative; right: 50px;" value="AhmadiAli128@gmail.com">
+        <br>
+        <label for="first-name">شماره تلفن:</label>
+        <label for="last-name" style="position: relative; right: 160px;">نقش کاربر :</label>
+        <br>
+        <input type="text" id="first-name" value="09057502610" >
+        <input type="text" id="last-name"style="position: relative; right: 50px;" value="مسئول واحد">
+        <br>
+         <br>
+         <input type="submit" value="ویرایش ">
+         <input type="submit" value="حذف حساب  ">
+         <hr>
+        <p>تغییر رمز عبور:</p>
+        <label for="">رمز عبور قبلی:</label>
+         <input type="text" id="password">
+         <br>
+        <label for="">رمز عبور جدید:</label>
+        <input type="text" id="password2">
+        <br>
+        <input type="submit" value="ثبت " onclick="alert2();" style="margin-left: 50px; margin-right: 50px;">
+
+    </fieldset>
+</div>
+</body>
+<script>
+    function alert2(){
+        var password=document.getElementById('password').value;
+        var password2=document.getElementById('password2').value;
+
+        if(password===password2){
+            alert("*رمز عبور جدید تکراری است*");
+        }
+        else{
+            alert('*تغییر رمز با موفقیت انجام شد*')
+        }
+    }
+</script>
+</html>

@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>صفحه Standby</title>
+    <script  src="../javascript/script.js"></script>
+<style>
+body.standby {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: white;
+    text-align: center;
+    margin: 30px;
+    padding: 30px;
+    background-color: rgb(102, 17, 17) ;
+    
+}
+.standby-container {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    cursor: pointer;
+    font-family: 'Courier New', Courier, monospace;
+    font-weight: 500;
+}
+.circle{
+    width: 380px;  /* اندازه دایره بر اساس عرض صفحه */
+    height: 380px;
+    border-radius: 50%;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    border: 2px solid white;
+    box-shadow: 5px 5px 15px white;
+}
+@media (max-width: 768px) {
+    .circle {
+        width: 60vw;
+        height: 60vw;
+    }
+
+    h1, h3, p {
+        font-size: 16px; /* تنظیم اندازه متن در موبایل */
+    }
+}
+
+
+
+    </style>
+</head>
+<body class="standby" onclick="goToMainPage()">
+    <div class="circle"></div>
+    <div class="standby-container">
+        <h1 style="font-weight: bold;">۱۵:۳٠</h1>
+        <h3>یکشنبه ۲٠ خرداد ماه</h3>
+        <br>
+       <p style="font-style:inherit;">*برای ادامه روی صفحه کلیک کنید*</p>
+    </div>
+</body>
+</html>
+

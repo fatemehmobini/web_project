@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script defer src="../javascript/script.js"></script>
+    <title>تشخیص چهره</title>
+<style>
+body {
+    background-color: rgb(255, 185, 199);
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+p{
+    text-align: center;
+    margin-top: 50px;
+    font-size: 30px;
+    margin-right:30px ;
+    color: rgb(161, 0, 48);
+font-family: Arial, Helvetica, sans-serif;    
+}
+h3{display: none;}
+video {
+    margin-left: auto;
+    margin-right: auto;
+    
+    border: 2px solid rgb(237, 6, 6);
+    box-shadow: 2px 2px 2px darkmagenta;
+    width: 800px;
+    height: 600px;
+    
+}
+ul{
+list-style: none;
+    width: 800px;
+    height:200px ;
+    line-height: 1.3;
+    color:brown
+ 
+}
+.time-box {
+    display: none;
+   margin-right: auto ;
+   margin-left: auto;
+    bottom: 10px;
+    background: rgb(255, 255, 255);
+    color: rgb(63, 0, 0);
+    padding: 5px 10px;
+    border-radius: 5px;
+    font-size: 18px;
+}
+@media (max-width: 768px) {
+    body {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    video {
+        width: 100%;
+        height: auto;
+        max-width: 400px; /* تنظیم حداکثر اندازه برای موبایل */
+    }
+
+    ul {
+        width: 90%; /* تنظیم عرض لیست برای موبایل */
+        height: auto;
+        padding: 10px;
+        font-size: 14px;
+    }
+
+    .time-box {
+        font-size: 16px;
+        padding: 5px;
+    }
+}
+
+
+    </style>
+</head>
+<body>
+    
+    <p >تشخیص چهره</p>
+       <ul dir="rtl">
+        <h4>به نکات زیر توجه فرمایید:</h4>
+        <br>
+        <li>لطفا به صورت کامل در مرکز دوربین قرار بگیرید✅</li>
+        <br>
+        <li> چهره شما به صورت کامل داخل کادر قرار گیرد  ✅<br></li>
+        <br>
+        <li>حدالامکان در مکانی خلوت و پرنور قرار بگیرید✅ <br></li>
+        <br>
+       </ul> 
+       <video id="video" autoplay></video>
+       <div class="time-box">
+        <span id="datetime"></span>
+        </div>    <br><br>
+    
+    
+        <br>
+       <br>
+
+       <h3>تشخیص چهره با موفقیت انجام شد</h3>
+        
+
+    </div>
+<script>
+const video = document.getElementById("video");
+const captureButton = document.getElementById("capture");
+
+// درخواست دسترسی به دوربین
+navigator.mediaDevices.getUserMedia({ video: true })
+    .then(stream => {
+        video.srcObject = stream;
+    })
+    .catch(error => {
+        console.error("خطا در دسترسی به دوربین:", error);
+    });
+//تابع نمایش زمان
+function updateDateTime() {
+const now = new Date();
+document.getElementById("datetime").innerText = now.toLocaleString("fa-IR");
+}
+setInterval(updateDateTime, 1000);
+//بعد دسترسی به دوربین تگ اچ 3 نشون داده میشه 
+video.addEventListener("loadeddata", () => {
+    document.querySelector("h3").style.display = "block";
+});
+//بعد دسترسی به ذوربین ساعت نشون داده میشه
+video.addEventListener("loadeddata", () => {
+    document.querySelector(".time-box").style.display = "block";
+});
+//بعد 5 ثانیه دوربین خاموش میشه
+video.addEventListener("loadeddata", () => {
+    setTimeout(() => {
+        video.srcObject.getTracks().forEach(track => track.stop());
+    }, 5000);
+});
+
+</script>
+
+
+</body>
+</html>
